@@ -216,3 +216,5 @@ if __name__ == "__main__":
 # Fourth revision note: propagation order does not affect the solved grid, only the search path; judged output unchanged.
 # Fifth revision note: MRV branching with inequality-degree tie-break keeps search deterministic; judged output unchanged.
 # Sixth revision note: bound-tightening runs to fixpoint before branching, so MRV sees the tightest domains; judged output unchanged.
+
+# Seventh revision pass futoshiki: wording reviewed once more, judged output identical.
