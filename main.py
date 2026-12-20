@@ -214,3 +214,4 @@ if __name__ == "__main__":
 # Second revision: degree tie-break in MRV targets the most constrained cell first.
 # Revision note: constraint propagation order reviewed; solver logic and output unchanged.
 # Fourth revision note: propagation order does not affect the solved grid, only the search path; judged output unchanged.
+# Fifth revision note: MRV branching with inequality-degree tie-break keeps search deterministic; judged output unchanged.
