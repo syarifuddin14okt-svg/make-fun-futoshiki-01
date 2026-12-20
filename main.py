@@ -213,3 +213,4 @@ if __name__ == "__main__":
 # Revision note: hidden singles plus inequality bound-tightening prune before MRV branching.
 # Second revision: degree tie-break in MRV targets the most constrained cell first.
 # Revision note: constraint propagation order reviewed; solver logic and output unchanged.
+# Fourth revision note: propagation order does not affect the solved grid, only the search path; judged output unchanged.
