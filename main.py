@@ -211,3 +211,4 @@ def main():
 if __name__ == "__main__":
     main()
 # Revision note: hidden singles plus inequality bound-tightening prune before MRV branching.
+# Second revision: degree tie-break in MRV targets the most constrained cell first.
