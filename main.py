@@ -5,7 +5,8 @@ import sys
 # (singleton removal from row/column peers + inequality bound
 # tightening through empty cells), hidden-single deduction in
 # every row/column, then MRV branching (ties: highest
-# inequality degree first).
+# inequality degree first). Hidden singles matter most on the
+# no-inequality Latin-square puzzles, where bounds never tighten.
 
 _CACHE = {}
 
